@@ -1,0 +1,144 @@
+Separate published Composer distributions, one temporary version constraint per install.
+Only league/commonmark changed in the lock. src matched each Git tag recursively.
+Ran the original suite offline with PHP 8.5.13 and PHPUnit 9.6.39. No fix applied.
+
+league/commonmark	2.9.1	73cb188c785abfa7a7bec73487148202968274c6
+32e2b1469fce304a97fe7ff8c4d034100e5bcd02d680c92fb82b9e65d2d89219  vendor/league/commonmark/src/Node/Node.php
+6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.....                                                               5 / 5 (100%)
+
+Time: 00:00.110, Memory: 6.00 MB
+
+OK (5 tests, 5 assertions)
+league/commonmark	2.9.2	72e9a87efcf41a8e83be3ed0866b69d77565cb12
+a8528459715886078ae79d1c4649663ac5feaf0b82538fca2ead6e004e7feaf7  vendor/league/commonmark/src/Node/Node.php
+6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.EEEE                                                               5 / 5 (100%)
+
+Time: 00:00.096, Memory: 6.00 MB
+
+There were 4 errors:
+
+1) Tests\UnfencedExtensionTest::test_with_tabs_and_no_filename
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:24
+
+2) Tests\UnfencedExtensionTest::test_with_tabs_and_filename
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:40
+
+3) Tests\UnfencedExtensionTest::test_with_multiple_tab_groups
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:56
+
+4) Tests\UnfencedExtensionTest::test_with_tab_script
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:72
+
+ERRORS!
+Tests: 5, Assertions: 1, Errors: 4.
+league/commonmark	2.10.4	40821b7606d8d946bac57dbd2290076c722e3a65
+a8528459715886078ae79d1c4649663ac5feaf0b82538fca2ead6e004e7feaf7  vendor/league/commonmark/src/Node/Node.php
+6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+
+.EEEE                                                               5 / 5 (100%)
+
+Time: 00:00.103, Memory: 6.00 MB
+
+There were 4 errors:
+
+1) Tests\UnfencedExtensionTest::test_with_tabs_and_no_filename
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:24
+
+2) Tests\UnfencedExtensionTest::test_with_tabs_and_filename
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:40
+
+3) Tests\UnfencedExtensionTest::test_with_multiple_tab_groups
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:56
+
+4) Tests\UnfencedExtensionTest::test_with_tab_script
+Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+
+/work/vendor/league/commonmark/src/Node/Node.php:257
+/work/src/UnfencedExtension.php:84
+/work/src/UnfencedExtension.php:63
+/work/vendor/league/commonmark/src/Environment/Environment.php:379
+/work/vendor/league/commonmark/src/Environment/Environment.php:348
+/work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+/work/vendor/league/commonmark/src/MarkdownConverter.php:59
+/work/tests/UnfencedExtensionTest.php:95
+/work/tests/UnfencedExtensionTest.php:72
+
+ERRORS!
+Tests: 5, Assertions: 1, Errors: 4.

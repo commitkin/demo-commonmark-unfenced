@@ -1,0 +1,100 @@
+Separate local control, outside the production comparison.
+Applied only the src diff in fix.patch from 33e90a8561ccf9b601d718ab61eaf225f11783db.
+The original five tests and fixtures remain unchanged. No new adjacent JS/TS test.
+Used the Commitkin Composer adapter from commitkin/commitkin 03ec23d85e9f17750f9630337d38b8ee9d2e04a0.
+Composer image linux/amd64 manifest sha256:00c34bf107ea859ce808b598ac1edad6ad3879136fc4425c8c8ab3cfb45b1b83
+The locally built candidate ZIP matches both production candidate attempts byte for byte.
+
+Commitkin demo https://github.com/commitkin/demo-commonmark/pull/1
+Production App 2043789 check 151668894339, comparison 01a274ae-1e7d-7493-9c86-641c915238b1
+Consumer workflow 49294130908, execution 01a274ae-1e91-7e6c-a889-b78bedbb9bd9
+thephpleague/commonmark #1140, git archive exports
+8a7626cdbab4e05b35133a771033ba21283d1306 -> demo base 4646f7b8fe1997ac0bda982a680da4921f57823a
+b9f5e1a080c87f57d30893e9d15bb5b6bc213c06 -> demo head e74cb7453a86d09084e5bd1ab643958dbfeca8b8
+GitHub test merge 9ae354e717dd4c9fd6081e73e5288c023b76a6f3 (same tree as head)
+cable8mm/commonmark-unfenced ecd02cb839ac5f29188ae0aa9f59aac290089d8e
+Demo consumer 3f4bad3663ef289287ff7d21bfd89dc1b71c52f0
+vendor/bin/phpunit, Linux amd64, PHP 8.5.13, Composer 2.11.3, PHPUnit 9.6.39
+Reconstructed lock. 2.10.12 is the solver label for the unversioned Git snapshots.
+The installed source matches the packaged ZIP. The hash marked - covers all tests and fixtures.
+
+| Composer could not detect the root package (cable8mm/commonmark-unfenced) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Composer could not detect the root package (cable8mm/commonmark-unfenced) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| ./composer.json is valid
+| Composer could not detect the root package (cable8mm/commonmark-unfenced) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Loading composer repositories with package information
+| Updating dependencies
+| Lock file operations: 0 installs, 1 update, 0 removals
+|   - Upgrading league/commonmark (2.10.12 a5f8f14 => 2.10.12)
+| Writing lock file
+| Composer could not detect the root package (cable8mm/commonmark-unfenced) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Installing dependencies from lock file (including require-dev)
+| Verifying lock file contents can be installed on current platform.
+| Package operations: 36 installs, 0 updates, 0 removals
+|   - Downloading league/commonmark (2.10.12)
+|   - Installing symfony/polyfill-php80 (v1.43.0): Extracting archive
+|   - Installing symfony/deprecation-contracts (v3.8.1): Extracting archive
+|   - Installing psr/event-dispatcher (1.0.0): Extracting archive
+|   - Installing nette/utils (v4.1.6): Extracting archive
+|   - Installing nette/schema (v1.4.0): Extracting archive
+|   - Installing dflydev/dot-access-data (v3.0.3): Extracting archive
+|   - Installing league/config (v1.2.0): Extracting archive
+|   - Installing league/commonmark (2.10.12): Extracting archive
+|   - Installing sebastian/version (3.0.2): Extracting archive
+|   - Installing sebastian/type (3.2.1): Extracting archive
+|   - Installing sebastian/resource-operations (3.0.4): Extracting archive
+|   - Installing sebastian/recursion-context (4.0.7): Extracting archive
+|   - Installing sebastian/object-reflector (2.0.4): Extracting archive
+|   - Installing sebastian/object-enumerator (4.0.4): Extracting archive
+|   - Installing sebastian/global-state (5.0.8): Extracting archive
+|   - Installing sebastian/exporter (4.0.9): Extracting archive
+|   - Installing sebastian/environment (5.1.5): Extracting archive
+|   - Installing sebastian/diff (4.0.6): Extracting archive
+|   - Installing sebastian/comparator (4.0.10): Extracting archive
+|   - Installing sebastian/code-unit (1.0.8): Extracting archive
+|   - Installing sebastian/cli-parser (1.0.2): Extracting archive
+|   - Installing phpunit/php-timer (5.0.3): Extracting archive
+|   - Installing phpunit/php-text-template (2.0.4): Extracting archive
+|   - Installing phpunit/php-invoker (3.1.1): Extracting archive
+|   - Installing phpunit/php-file-iterator (3.0.6): Extracting archive
+|   - Installing theseer/tokenizer (1.3.1): Extracting archive
+|   - Installing nikic/php-parser (v5.10.0): Extracting archive
+|   - Installing sebastian/lines-of-code (1.0.4): Extracting archive
+|   - Installing sebastian/complexity (2.0.3): Extracting archive
+|   - Installing sebastian/code-unit-reverse-lookup (2.0.3): Extracting archive
+|   - Installing phpunit/php-code-coverage (9.2.32): Extracting archive
+|   - Installing phar-io/version (3.2.1): Extracting archive
+|   - Installing phar-io/manifest (2.0.4): Extracting archive
+|   - Installing myclabs/deep-copy (1.14.0): Extracting archive
+|   - Installing doctrine/instantiator (2.2.0): Extracting archive
+|   - Installing phpunit/phpunit (9.6.39): Extracting archive
+| Generating autoload files
+| 29 packages you are using are looking for funding.
+| Use the `composer fund` command to find out more!
+| Composer could not detect the root package (cable8mm/commonmark-unfenced) version, defaulting to '1.0.0'. See https://getcomposer.org/root-version
+| Checking platform requirements for packages in the vendor dir
+| ext-dom       20031129   success 
+| ext-filter    8.5.13     success 
+| ext-json      8.5.13     success 
+| ext-libxml    8.5.13     success 
+| ext-mbstring  8.5.13     success 
+| ext-phar      8.5.13     success 
+| ext-tokenizer 8.5.13     success 
+| ext-xmlwriter 8.5.13     success 
+| php           8.5.13     success 
+| bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3  /inputs/change.zip
+| a8528459715886078ae79d1c4649663ac5feaf0b82538fca2ead6e004e7feaf7  vendor/league/commonmark/src/Node/Node.php
+| 6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+| e28de8f659392171a7594431dcf59111f73d13cba50eddf8b63e4a7a79cef065  src/Node/FencedCodeContainer.php
+| 1a1f7382489f0d941e44b0d0e7470d0416a3a4154e26ccc01357558f6db4d5f5  src/Node/TabbedCode.php
+| 9691a7de1a01962a4d9e43b5af7362896ec86c76bdb45cc045322c15c7e10a41  -
+COMMITKIN_PACKAGE {"artifact":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","installed":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","selected_version":"2.10.12","dependencies":"491a5740d29a5b2c516b429bad45c00479d018f111ec94dd840695faa1bbf6cb"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+| 
+| .....                                                               5 / 5 (100%)
+| 
+| Time: 00:00.066, Memory: 6.00 MB
+| 
+| OK (5 tests, 5 assertions)
+COMMITKIN_RESULTS {"passed":5,"failures":[]}

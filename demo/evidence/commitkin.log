@@ -1,0 +1,175 @@
+Commitkin demo https://github.com/commitkin/demo-commonmark/pull/1
+Production App 2043789 check 151668894339, comparison 01a274ae-1e7d-7493-9c86-641c915238b1
+Consumer workflow 49294130908, execution 01a274ae-1e91-7e6c-a889-b78bedbb9bd9
+thephpleague/commonmark #1140, git archive exports
+8a7626cdbab4e05b35133a771033ba21283d1306 -> demo base 4646f7b8fe1997ac0bda982a680da4921f57823a
+b9f5e1a080c87f57d30893e9d15bb5b6bc213c06 -> demo head e74cb7453a86d09084e5bd1ab643958dbfeca8b8
+GitHub test merge 9ae354e717dd4c9fd6081e73e5288c023b76a6f3 (same tree as head)
+cable8mm/commonmark-unfenced ecd02cb839ac5f29188ae0aa9f59aac290089d8e
+Demo consumer 3f4bad3663ef289287ff7d21bfd89dc1b71c52f0
+vendor/bin/phpunit, Linux amd64, PHP 8.5.13, Composer 2.11.3, PHPUnit 9.6.39
+Reconstructed lock. 2.10.12 is the solver label for the unversioned Git snapshots.
+The installed source matches the packaged ZIP. The hash marked - covers all tests and fixtures.
+
+Workflow excerpts from the hash checks through PHPUnit output. Job and timestamp prefixes omitted.
+
+Base
+| 013560e8694362c06080ff53f04dc0540e91285a76efeda8b31db1d50b9a7d9a  /inputs/change.zip
+| 32e2b1469fce304a97fe7ff8c4d034100e5bcd02d680c92fb82b9e65d2d89219  vendor/league/commonmark/src/Node/Node.php
+| 6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+| 2dfd1e273afbfcc6f3d00a05cdc12b12ea00a183c5f97ffe20b397f576c0ee33  src/Node/FencedCodeContainer.php
+| 836cfa60c0cad4f72884c971f09e9ac304205c4801c2c8eb782e347b5122bed7  src/Node/TabbedCode.php
+| 9691a7de1a01962a4d9e43b5af7362896ec86c76bdb45cc045322c15c7e10a41  -
+COMMITKIN_PACKAGE {"artifact":"013560e8694362c06080ff53f04dc0540e91285a76efeda8b31db1d50b9a7d9a","installed":"013560e8694362c06080ff53f04dc0540e91285a76efeda8b31db1d50b9a7d9a","selected_version":"2.10.12","dependencies":"491a5740d29a5b2c516b429bad45c00479d018f111ec94dd840695faa1bbf6cb"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+| 
+| .....                                                               5 / 5 (100%)
+| 
+| Time: 00:00.014, Memory: 6.00 MB
+| 
+| OK (5 tests, 5 assertions)
+
+Proposed merge
+| bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3  /inputs/change.zip
+| a8528459715886078ae79d1c4649663ac5feaf0b82538fca2ead6e004e7feaf7  vendor/league/commonmark/src/Node/Node.php
+| 6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+| 2dfd1e273afbfcc6f3d00a05cdc12b12ea00a183c5f97ffe20b397f576c0ee33  src/Node/FencedCodeContainer.php
+| 836cfa60c0cad4f72884c971f09e9ac304205c4801c2c8eb782e347b5122bed7  src/Node/TabbedCode.php
+| 9691a7de1a01962a4d9e43b5af7362896ec86c76bdb45cc045322c15c7e10a41  -
+COMMITKIN_PACKAGE {"artifact":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","installed":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","selected_version":"2.10.12","dependencies":"491a5740d29a5b2c516b429bad45c00479d018f111ec94dd840695faa1bbf6cb"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+| 
+| .EEEE                                                               5 / 5 (100%)
+| 
+| Time: 00:00.016, Memory: 8.00 MB
+| 
+| There were 4 errors:
+| 
+| 1) Tests\UnfencedExtensionTest::test_with_tabs_and_no_filename
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:24
+| 
+| 2) Tests\UnfencedExtensionTest::test_with_tabs_and_filename
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:40
+| 
+| 3) Tests\UnfencedExtensionTest::test_with_multiple_tab_groups
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:56
+| 
+| 4) Tests\UnfencedExtensionTest::test_with_tab_script
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:72
+| 
+| ERRORS!
+| Tests: 5, Assertions: 1, Errors: 4.
+
+Fresh retry
+| bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3  /inputs/change.zip
+| a8528459715886078ae79d1c4649663ac5feaf0b82538fca2ead6e004e7feaf7  vendor/league/commonmark/src/Node/Node.php
+| 6918df2011cb60723b06820001761ec36595cee1e104a90beafb09efd368b2ae  tests/UnfencedExtensionTest.php
+| 2dfd1e273afbfcc6f3d00a05cdc12b12ea00a183c5f97ffe20b397f576c0ee33  src/Node/FencedCodeContainer.php
+| 836cfa60c0cad4f72884c971f09e9ac304205c4801c2c8eb782e347b5122bed7  src/Node/TabbedCode.php
+| 9691a7de1a01962a4d9e43b5af7362896ec86c76bdb45cc045322c15c7e10a41  -
+COMMITKIN_PACKAGE {"artifact":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","installed":"bc0755ca81df6710c41ce87911413d18d4b1ae02c456af0ee80f269a762630a3","selected_version":"2.10.12","dependencies":"491a5740d29a5b2c516b429bad45c00479d018f111ec94dd840695faa1bbf6cb"}
+COMMITKIN_TEST_START
+| PHPUnit 9.6.39 by Sebastian Bergmann and contributors.
+| 
+| .EEEE                                                               5 / 5 (100%)
+| 
+| Time: 00:00.016, Memory: 8.00 MB
+| 
+| There were 4 errors:
+| 
+| 1) Tests\UnfencedExtensionTest::test_with_tabs_and_no_filename
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:24
+| 
+| 2) Tests\UnfencedExtensionTest::test_with_tabs_and_filename
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:40
+| 
+| 3) Tests\UnfencedExtensionTest::test_with_multiple_tab_groups
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:56
+| 
+| 4) Tests\UnfencedExtensionTest::test_with_tab_script
+| Error: Typed property League\CommonMark\Node\Node::$data must not be accessed before initialization
+| 
+| /work/vendor/league/commonmark/src/Node/Node.php:257
+| /work/src/UnfencedExtension.php:84
+| /work/src/UnfencedExtension.php:63
+| /work/vendor/league/commonmark/src/Environment/Environment.php:379
+| /work/vendor/league/commonmark/src/Environment/Environment.php:348
+| /work/vendor/league/commonmark/src/Parser/MarkdownParser.php:108
+| /work/vendor/league/commonmark/src/MarkdownConverter.php:59
+| /work/tests/UnfencedExtensionTest.php:95
+| /work/tests/UnfencedExtensionTest.php:72
+| 
+| ERRORS!
+| Tests: 5, Assertions: 1, Errors: 4.
